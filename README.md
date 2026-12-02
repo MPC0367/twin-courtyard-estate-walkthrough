@@ -2,14 +2,18 @@
 
 [Open the interactive walkthrough](https://mpc0367.github.io/twin-courtyard-estate-walkthrough/)
 
-Two courtyard houses with private office suites, a shared wellness pavilion with a large onsen and zen garden, separate driver and maid accommodation, private laundries in both houses, and a ten-bay garage with a seven-car collection in Krungthep Kreetha, Bangkok. The viewer runs in a modern desktop or mobile browser with WebGL 2.
+Two courtyard houses with private office suites, a shared wellness pavilion with a large onsen and zen garden, separate driver and maid accommodation, private laundries in both houses, five additional ground-level parking bays, and a ten-bay garage with a seven-car collection in Krungthep Kreetha, Bangkok. The viewer runs in a modern desktop or mobile browser with WebGL 2.
 
 Choose **Walk** and use WASD or the arrow keys to move. Drag to look around. On a touchscreen, use the directional pad. Approach a door, the garage shutter or an estate gate and press **E**, or tap its prompt, to open or close it. **Render quality** enables enhanced materials, reflections and contact shadows.
 
 The driver’s southeast suite has a dedicated protected stair to the basement and a raised arrival connection. The southwest residence contains two private maid suites, a shared pantry/lounge and laundry. Each main house has its own enclosed laundry. Essential power and flood controls occupy a separate southwest utility pavilion, freeing the spa frontage for a raised zen garden.
 
+Five marked parking bays sit beside the south entrance, bringing the estate to 15 spaces in total. The basement retains its four EV charging bays. The surface forecourt has a 5.5 m manoeuvring aisle, runner-priority gate crossing, and a retained eastern step-free approach.
+
 ## Saved entrances
 
+- [Ground parking overview](https://mpc0367.github.io/twin-courtyard-estate-walkthrough/#orbit:ground-parking)
+- [Walk through the parking entrance](https://mpc0367.github.io/twin-courtyard-estate-walkthrough/#walk:ground-parking-arrival)
 - [Driver residence and basement stair](https://mpc0367.github.io/twin-courtyard-estate-walkthrough/#walk:driver-arrival)
 - [Maids residence](https://mpc0367.github.io/twin-courtyard-estate-walkthrough/#walk:staff-common)
 - [House A laundry](https://mpc0367.github.io/twin-courtyard-estate-walkthrough/#walk:laundry-a)
