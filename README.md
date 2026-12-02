@@ -2,15 +2,19 @@
 
 [Open the interactive walkthrough](https://mpc0367.github.io/twin-courtyard-estate-walkthrough/)
 
-Two courtyard houses with private office suites, a shared wellness pavilion with a large onsen, a raised staff residence for one driver and two maids, and a ten-bay garage with a seven-car collection in Krungthep Kreetha, Bangkok. The viewer runs in a modern desktop or mobile browser with WebGL 2.
+Two courtyard houses with private office suites, a shared wellness pavilion with a large onsen and zen garden, separate driver and maid accommodation, private laundries in both houses, and a ten-bay garage with a seven-car collection in Krungthep Kreetha, Bangkok. The viewer runs in a modern desktop or mobile browser with WebGL 2.
 
 Choose **Walk** and use WASD or the arrow keys to move. Drag to look around. On a touchscreen, use the directional pad. Approach a door, the garage shutter or an estate gate and press **E**, or tap its prompt, to open or close it. **Render quality** enables enhanced materials, reflections and contact shadows.
 
-The staff residence has three private bedrooms and ensuites, a shared pantry/lounge, laundry, a raised arrival connection and a garden service path to the kitchens.
+The driver’s southeast suite has a dedicated protected stair to the basement and a raised arrival connection. The southwest residence contains two private maid suites, a shared pantry/lounge and laundry. Each main house has its own enclosed laundry. Essential power and flood controls occupy a separate southwest utility pavilion, freeing the spa frontage for a raised zen garden.
 
 ## Saved entrances
 
-- [Staff residence](https://mpc0367.github.io/twin-courtyard-estate-walkthrough/#walk:staff-common)
+- [Driver residence and basement stair](https://mpc0367.github.io/twin-courtyard-estate-walkthrough/#walk:driver-arrival)
+- [Maids residence](https://mpc0367.github.io/twin-courtyard-estate-walkthrough/#walk:staff-common)
+- [House A laundry](https://mpc0367.github.io/twin-courtyard-estate-walkthrough/#walk:laundry-a)
+- [House B laundry](https://mpc0367.github.io/twin-courtyard-estate-walkthrough/#walk:laundry-b)
+- [Spa zen garden](https://mpc0367.github.io/twin-courtyard-estate-walkthrough/#walk:zen-garden)
 - [Shared onsen and spa](https://mpc0367.github.io/twin-courtyard-estate-walkthrough/#walk:shared-onsen)
 - [House A private offices](https://mpc0367.github.io/twin-courtyard-estate-walkthrough/#walk:private-office-a)
 - [House B private offices](https://mpc0367.github.io/twin-courtyard-estate-walkthrough/#walk:private-office-b)
