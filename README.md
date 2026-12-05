@@ -8,10 +8,16 @@ Choose **Walk** and use WASD or the arrow keys to move. Drag to look around. On 
 
 The driver’s southeast suite has a dedicated protected stair to the basement and a raised arrival connection. The southwest residence contains two private maid suites, a shared pantry/lounge and laundry. Each main house has its own enclosed laundry. Essential power and flood controls occupy a separate southwest utility pavilion, freeing the spa frontage for a raised zen garden.
 
-Five marked parking bays sit beside the south entrance, bringing the estate to 15 spaces in total. The basement retains its four EV charging bays. The surface forecourt has a 5.5 m manoeuvring aisle, runner-priority gate crossing, and a retained eastern step-free approach.
+Five covered parking bays sit beside the south entrance, bringing the estate to 15 spaces in total. The basement retains its four EV charging bays. The surface forecourt has a 5.5 m manoeuvring aisle, runner-priority gate crossing, and a relocated eastern step-free approach outside the full 5.22 m vehicle opening.
+
+Both parking levels use recessed luminous floor strips for bay boundaries. The ground parking has a rear-supported timber-lined canopy; its front edge and manoeuvring aisle remain open. The driver stair has continuous retaining-wall returns and the rail beside the basement collection has been removed.
+
+A new basement listening room connects to the west gallery through an acoustic vestibule. It contains a detailed turntable and electronics rack, two large horn speakers, a generous sofa, walnut vinyl storage and acoustic finishes.
 
 ## Saved entrances
 
+- [Vinyl listening room](https://mpc0367.github.io/twin-courtyard-estate-walkthrough/#walk:vinyl-room)
+- [Turntable and loudspeakers](https://mpc0367.github.io/twin-courtyard-estate-walkthrough/#fly:vinyl-turntable)
 - [Ground parking overview](https://mpc0367.github.io/twin-courtyard-estate-walkthrough/#orbit:ground-parking)
 - [Walk through the parking entrance](https://mpc0367.github.io/twin-courtyard-estate-walkthrough/#walk:ground-parking-arrival)
 - [Driver residence and basement stair](https://mpc0367.github.io/twin-courtyard-estate-walkthrough/#walk:driver-arrival)
@@ -29,3 +35,8 @@ Five marked parking bays sit beside the south entrance, bringing the estate to 1
 - [Rear motor gate](https://mpc0367.github.io/twin-courtyard-estate-walkthrough/#walk:rear-gate)
 
 The repository contains the browser viewer, compressed model data and on-demand reference images. To view a downloaded copy, serve this folder over local HTTP and open index.html.
+
+## Listening-room references
+
+- [Devon Turnbull / OJAS at 180 Studios](https://www.180studios.com/listening-room) — dedicated listening and substantial horn loudspeakers.
+- [USM × Symbol Record Stand](https://us.usm.com/products/usm-x-symbol-record-stand-45) — integrated record browsing and audio storage.
